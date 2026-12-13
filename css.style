@@ -1,232 +1,141 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 70px;
-}
-
-* {
-    box-sizing: border-box;
 }
 
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f2f0f5;
-    color: #17131e;
+    background: #f2f2f2;
 }
 
-/* HOME */
-.home {
+.header {
     background: #a78bfa;
     color: white;
     text-align: center;
-    padding: 75px 20px;
+    padding: 35px 15px;
 }
 
-.home h1 {
-    font-size: 35px;
-    margin-bottom: 15px;
+.header h1 {
+    margin: 0;
+    font-size: 32px;
 }
 
-.home p {
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-.home-btn {
-    display: inline-block;
-    background: white;
-    color: #7653c8;
-    padding: 13px 25px;
-    margin-top: 15px;
-    border-radius: 25px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-/* NAVIGATION */
-nav {
-    background: #211d25;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 35px;
-    padding: 20px 10px;
+.nav {
+    background: #222222;
+    text-align: center;
+    padding: 12px;
     position: sticky;
     top: 0;
-    z-index: 10;
 }
 
-nav a {
-    color: #eee5ff;
+.nav a {
+    color: #ddd6fe;
     text-decoration: none;
-    font-size: 19px;
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 16px;
 }
 
-nav a:hover {
-    color: #b99aff;
+.card {
+    background: #ddd6fe;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 15px;
 }
 
-/* SECTIONS */
-.section {
-    padding: 35px 20px;
-    scroll-margin-top: 75px;
-}
-
-.resume-card {
-    background: #e2d8ff;
-    max-width: 850px;
-    margin: 15px auto;
-    padding: 45px;
-    border-radius: 30px;
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    gap: 10px;
 }
 
-.profile {
+.about img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 15px;
+    background: white;
+    padding: 5px;
+    border: 3px solid white;
+}
+
+.about p {
+    line-height: 1.5;
+}
+
+.contact-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-box img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 15px;
+    background: white;
+    padding: 5px;
+    border: 3px solid white;
+}
+
+.contact-info {
     width: 100%;
-    max-width: 420px;
-    height: 400px;
-    object-fit: cover;
-    background: white;
-    padding: 12px;
-    border-radius: 30px;
-    margin-bottom: 25px;
-}
-
-.resume-card h2 {
-    font-size: 34px;
-    margin: 25px 0;
-}
-
-.description {
-    font-size: 21px;
-    line-height: 1.7;
-    max-width: 650px;
-    margin: auto;
-}
-
-.details {
-    text-align: left;
-    margin-top: 45px;
-}
-
-.details p,
-.details li {
-    font-size: 19px;
-    line-height: 1.8;
-}
-
-.details ul {
-    padding-left: 30px;
-}
-
-/* PROJECTS */
-.project-box {
-    background: #f8f5ff;
-    padding: 22px;
-    margin: 20px 0;
-    border-radius: 18px;
-    text-align: left;
-}
-
-.project-box h3 {
-    color: #7653c8;
-    font-size: 23px;
-}
-
-.project-box p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-/* CONTACT */
-.contact-photo {
-    width: 230px;
-    height: 230px;
-    object-fit: cover;
-    background: white;
-    padding: 10px;
-    border-radius: 30px;
 }
 
 .contact-item {
     display: flex;
     align-items: center;
-    gap: 20px;
-    margin: 22px 0;
-    text-align: left;
-    font-size: 19px;
-    overflow-wrap: anywhere;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 15px;
 }
 
-.contact-item span {
-    background: white;
-    color: #7653c8;
-    min-width: 55px;
-    height: 55px;
+.contact-item a {
+    color: #4c1d95;
+    text-decoration: underline;
+    word-break: break-word;
+}
+
+.icon {
+    width: 32px;
+    height: 32px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 24px;
+    font-size: 18px;
+    flex-shrink: 0;
+    background: white;
 }
 
-.contact-item a {
-    color: #211d25;
-    text-decoration: none;
-}
-
-.contact-item p {
-    margin: 0;
-}
-
-/* FOOTER */
-footer {
-    background: #211d25;
+.fb-icon {
+    background: #1877F2;
     color: white;
-    text-align: center;
-    padding: 20px;
+    font-weight: bold;
 }
 
-/* MOBILE RESPONSIVE */
-@media (max-width: 600px) {
-    .home h1 {
-        font-size: 27px;
+.footer {
+    background: #222222;
+    color: #ddd6fe;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (min-width: 600px) {
+    .contact-box {
+        flex-direction: row;
+        justify-content: center;
+        gap: 30px;
     }
 
-    nav {
-        gap: 20px;
-    }
-
-    nav a {
-        font-size: 16px;
-    }
-
-    .resume-card {
-        padding: 25px 18px;
-    }
-
-    .profile {
-        height: auto;
-        max-height: 400px;
-    }
-
-    .resume-card h2 {
-        font-size: 29px;
-    }
-
-    .description {
-        font-size: 18px;
-    }
-
-    .details p,
-    .details li {
-        font-size: 17px;
-    }
-
-    .contact-item {
-        font-size: 15px;
-        gap: 12px;
+    .contact-info {
+        width: auto;
     }
 }
